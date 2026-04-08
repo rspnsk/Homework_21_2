@@ -215,3 +215,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.idea/
+# SQLite базы данных
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+
+# Временные файлы SQLite (WAL и SHM)
+*.db-shm
+*.db-wal
