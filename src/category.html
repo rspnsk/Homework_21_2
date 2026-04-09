@@ -23,11 +23,11 @@
     }
 </style>
 <body>
-<div class="container-fluid">
-    <div class="row">
-        <div class="col-2 sidebar">
+<div class="container-fluid"> <!--растянуть контейнер на полную ширину окна браузера.-->
+    <div class="row">         <!--сетку на 12-колонок.-->
+        <div class="col-2 sidebar">  <!--Колонка шириной в две ячейки. чёрный фон и белый текст.-->
             <h6>Меню</h6>
-            <hr class="border-2"/>
+            <hr class="border-2"/>   <!--линия, отделяющая заголовок от ссылок.-->
             <h4><a class="col-2" href="main.html">Главная</a></h4>
             <h4><a class="col-2" href="category.html">Категории</a></h4>
             <h4><a class="col-2" href="catalog.html">Заказы</a></h4>
@@ -46,11 +46,12 @@
                 </ul>
             </div>
         </div>
-        <div class="col-10">
+        <div class="col-10">  <!--10 оставшихся колонок.-->
             <div class="text-center"> <!-- Класс text-center централизации текста -->
                 <h1 style="margin-top: 70px; margin-bottom: 50px">Категория</h1>
             </div>
-            <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!--Карточки товаров:.-->
+            <div class="row row-cols-1 row-cols-md-3 g-4">  <!--контейнер карточек товаров, в 1 колонку на маленьких экранах и в 3 колонки на средних.-->
                 <div class="col">
                     <div class="card card_param">
                         <div class="card-body text-center"> <!-- Класс text-center для центрирования текста внутри карточки -->
@@ -58,7 +59,7 @@
                             <hr class="border-2"/>
                             <h4 class="card-title">$ 100</h4>
                             <p class="card-text">10 users included, 2 GB of storage, Email support, Help center access</p>
-                            <a href="#" class="btn btn-primary" style="width: 100%; margin-top: 20px;">Button</a>
+                            <a href="#" class="btn btn-primary" style="width: 100%; margin-top: 20px;">Button</a> <!-- кнопка покупки, оформленная в стиле Bootstrap..-->
                         </div>
                     </div>
                 </div>
